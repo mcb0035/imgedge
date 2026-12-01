@@ -12,13 +12,13 @@ authors = [{ name = "Matthew Bedford" }]
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.13"
-dependencies = ["numpy==2.5.5", "pillow==13.0.0", "ai-edge-litert==2.3.0"]
+dependencies = ["numpy==2.5.5", "pillow==13.0.0", "ai-edge-litert==2.4.1"]
 
 [project.optional-dependencies]
 voters = ["timm==1.0.31", "torch==2.15.0"]
 onnx = ["onnxruntime==1.32.0"]
 eval = ["pyzipper==0.4.0"]
-siglip = ["transformers==5.23.0", "sentencepiece==0.2.3"]
+siglip = ["transformers==5.24.1", "sentencepiece==0.2.3"]
 mobileclip = ["open_clip_torch==4.2.2"]
 dev = ["pytest==9.2.0", "ruff==0.17.6", "pip-audit==2.10.1", "pre-commit==4.7.0", "pytest-codspeed==5.0.4", "pytest-cov==7.1.0"]
 
